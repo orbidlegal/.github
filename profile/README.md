@@ -15,6 +15,23 @@ Orbid Legal (operated by **Galaxias Inc.**, a Delaware corporation in the United
 | [**global-data-breach-deadlines**](https://github.com/orbidlegal/global-data-breach-deadlines) | Zero-dependency statutory data breach notification deadline calculator, JSON ruleset, and CLI covering EU GDPR, Singapore PDPA, Thailand PDPA, Indonesia UU PDP, and Malaysia PDPA | [orbidlegal.com/tools/data-breach-deadline](https://orbidlegal.com/tools/data-breach-deadline) |
 | [**dify-plugin-cross-border-legal**](https://github.com/orbidlegal/dify-plugin-cross-border-legal) | Read-only, zero-auth Dify tool plugin querying the live 2026 Cross-Border Legal Benchmark and arbitration fee tables | [orbidlegal.com/benchmark/data.json](https://orbidlegal.com/benchmark/data.json) |
 
+## Registries, Packages & Permanent Citations
+
+| Surface | Identifier / Packages | Link |
+|---|---|---|
+| **Verified GitHub Organization** | `orbidlegal` | [github.com/orbidlegal](https://github.com/orbidlegal) |
+| **npm Organization** | `@orbidlegal/cross-border-legal-mcp`, `@orbidlegal/arbitration-cost`, `@orbidlegal/data-breach-deadlines` | [npmjs.com/org/orbidlegal](https://www.npmjs.com/org/orbidlegal) |
+| **Official MCP Registry** | `io.github.orbidlegal/cross-border-legal-mcp@1.0.0` | [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.orbidlegal%2Fcross-border-legal-mcp) |
+| **Glama Official MCP Server** | `orbidlegal/cross-border-legal-playbooks` | [![Glama MCP Server](https://glama.ai/mcp/servers/orbidlegal/cross-border-legal-playbooks/badges/score.svg)](https://glama.ai/mcp/servers/orbidlegal/cross-border-legal-playbooks) |
+
+### Permanent CERN Zenodo Concept DOIs
+
+| Repository | Concept DOI | Badge |
+|---|---|---|
+| [**cross-border-legal-playbooks**](https://github.com/orbidlegal/cross-border-legal-playbooks) | `10.5281/zenodo.25657808` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25657808.svg)](https://doi.org/10.5281/zenodo.25657808) |
+| [**arbitration-cost-calculator**](https://github.com/orbidlegal/arbitration-cost-calculator) | `10.5281/zenodo.25657812` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25657812.svg)](https://doi.org/10.5281/zenodo.25657812) |
+| [**global-data-breach-deadlines**](https://github.com/orbidlegal/global-data-breach-deadlines) | `10.5281/zenodo.25657821` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25657821.svg)](https://doi.org/10.5281/zenodo.25657821) |
+
 ## Web Resources & Documentation
 
 - **Fixed-Fee Cross-Border Contract Review** (11 active markets across Europe, APAC, and US): [orbidlegal.com/fixed-fee-cross-border-contract-review](https://orbidlegal.com/fixed-fee-cross-border-contract-review)
