@@ -14,6 +14,7 @@ Orbid Legal (operated by **Galaxias Inc.**, a Delaware corporation in the United
 | **2026 Cross-Border Legal Benchmark (JSON / Markdown API)** | Free, no-auth HTTPS + CORS JSON & Markdown benchmark covering entity capital rules, EOR caps, data breach clocks, SIAC/HKIAC/ICC/DIS arbitration fees, illustrative severance, and Incoterms 2020 | [orbidlegal.com/benchmark](https://orbidlegal.com/benchmark) / [`data.json`](https://orbidlegal.com/benchmark/data.json) |
 | **Fixed-Fee Cross-Border Contract Review** | Scope, 11 active markets (DE, PL, UK, SG, TH, VN, ID, MY, PH, HK, US; FR & NL coming soon), deliverables, and turnaround model | [orbidlegal.com/fixed-fee-cross-border-contract-review](https://orbidlegal.com/fixed-fee-cross-border-contract-review) |
 | **Hourly Law Firm vs Matter Pack Comparison** | Side-by-side breakdown of cost predictability, change orders, direct counsel engagement, and turnaround | [orbidlegal.com/vs/hourly-law-firm-vs-matter-pack](https://orbidlegal.com/vs/hourly-law-firm-vs-matter-pack) |
+| **Orbid Legal Help Center** | Multilingual client and law firm workspace guides covering intake, KYC, fixed-fee quotes, direct counsel engagement, and delivery | [docs.orbidlegal.com](https://docs.orbidlegal.com) |
 | **Free No-Login Calculators** | Arbitration cost (ICC/SIAC/HKIAC/DIS), EOR vs local entity, data breach deadlines, hourly vs fixed-fee scoping | [orbidlegal.com/tools](https://orbidlegal.com/tools) |
 
 ## Contact
