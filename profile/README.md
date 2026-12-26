@@ -6,16 +6,21 @@ Orbid Legal (operated by **Galaxias Inc.**, a Delaware corporation in the United
 
 > **Role & Independence:** Orbid Legal is **not a law firm** and does not give legal advice. Initial scoping is free (no account required). Clients pass KYC and conflict clearance, contract directly with independent licensed local counsel, and pay **100% of counsel's fixed legal fee directly to counsel**. Orbid bills its intake and platform fee separately with **zero referral fees, zero fee splitting, and zero AI model training** on client contracts or counsel work product. Confirmed legal review window: **48 to 72 hours** after engagement.
 
-## Open-Source Resources & Public APIs
+## Open-Source Repositories (MIT)
 
-| Resource | Description | Link |
+| Repository | Description | Live Companion |
 |---|---|---|
-| **Cross-Border Legal Playbooks & MCP Server (MIT)** | Zero-dependency Node.js stdio MCP server, CLI, `SKILL.md`, 20 bilingual (EN/ZH) B2B starter contract templates, 20 primary-source statutory checklists across 8 jurisdictions, and bundled 2026 benchmark dataset | [orbidlegal/cross-border-legal-playbooks](https://github.com/orbidlegal/cross-border-legal-playbooks) |
-| **2026 Cross-Border Legal Benchmark (JSON / Markdown API)** | Free, no-auth HTTPS + CORS JSON & Markdown benchmark covering entity capital rules, EOR caps, data breach clocks, SIAC/HKIAC/ICC/DIS arbitration fees, illustrative severance, and Incoterms 2020 | [orbidlegal.com/benchmark](https://orbidlegal.com/benchmark) / [`data.json`](https://orbidlegal.com/benchmark/data.json) |
-| **Fixed-Fee Cross-Border Contract Review** | Scope, 11 active markets (DE, PL, UK, SG, TH, VN, ID, MY, PH, HK, US; FR & NL coming soon), deliverables, and turnaround model | [orbidlegal.com/fixed-fee-cross-border-contract-review](https://orbidlegal.com/fixed-fee-cross-border-contract-review) |
-| **Hourly Law Firm vs Matter Pack Comparison** | Side-by-side breakdown of cost predictability, change orders, direct counsel engagement, and turnaround | [orbidlegal.com/vs/hourly-law-firm-vs-matter-pack](https://orbidlegal.com/vs/hourly-law-firm-vs-matter-pack) |
-| **Orbid Legal Help Center** | Multilingual client and law firm workspace guides covering intake, KYC, fixed-fee quotes, direct counsel engagement, and delivery | [docs.orbidlegal.com](https://docs.orbidlegal.com) |
-| **Free No-Login Calculators** | Arbitration cost (ICC/SIAC/HKIAC/DIS), EOR vs local entity, data breach deadlines, hourly vs fixed-fee scoping | [orbidlegal.com/tools](https://orbidlegal.com/tools) |
+| [**cross-border-legal-playbooks**](https://github.com/orbidlegal/cross-border-legal-playbooks) | Zero-dependency Node.js stdio MCP server, CLI, `SKILL.md`, 20 bilingual (EN/ZH) B2B starter contract templates, 20 primary-source statutory checklists across 8 jurisdictions, and bundled 2026 benchmark dataset | [orbidlegal.com/benchmark](https://orbidlegal.com/benchmark) / [`data.json`](https://orbidlegal.com/benchmark/data.json) |
+| [**arbitration-cost-calculator**](https://github.com/orbidlegal/arbitration-cost-calculator) | Zero-dependency ESM library, CLI, and verified institutional fee schedules comparing ICC, SIAC, HKIAC, and DIS sole vs three-arbitrator costs | [orbidlegal.com/tools/arbitration-cost/icc](https://orbidlegal.com/tools/arbitration-cost/icc) |
+| [**global-data-breach-deadlines**](https://github.com/orbidlegal/global-data-breach-deadlines) | Zero-dependency statutory data breach notification deadline calculator, JSON ruleset, and CLI covering EU GDPR, Singapore PDPA, Thailand PDPA, Indonesia UU PDP, and Malaysia PDPA | [orbidlegal.com/tools/data-breach-deadline](https://orbidlegal.com/tools/data-breach-deadline) |
+| [**dify-plugin-cross-border-legal**](https://github.com/orbidlegal/dify-plugin-cross-border-legal) | Read-only, zero-auth Dify tool plugin querying the live 2026 Cross-Border Legal Benchmark and arbitration fee tables | [orbidlegal.com/benchmark/data.json](https://orbidlegal.com/benchmark/data.json) |
+
+## Web Resources & Documentation
+
+- **Fixed-Fee Cross-Border Contract Review** (11 active markets across Europe, APAC, and US): [orbidlegal.com/fixed-fee-cross-border-contract-review](https://orbidlegal.com/fixed-fee-cross-border-contract-review)
+- **Hourly Law Firm vs Matter Pack Comparison**: [orbidlegal.com/vs/hourly-law-firm-vs-matter-pack](https://orbidlegal.com/vs/hourly-law-firm-vs-matter-pack)
+- **Orbid Legal Help Center** (EN, DE, ZH-Hans, ZH-Hant): [docs.orbidlegal.com](https://docs.orbidlegal.com)
+- **Free No-Login Calculators** (Arbitration, EOR vs Entity, Data Breach Deadlines, Retainer vs Hourly): [orbidlegal.com/tools](https://orbidlegal.com/tools)
 
 ## Contact
 
